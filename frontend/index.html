@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="SkillBridge — The premier freelance marketplace connecting top clients with skilled freelancers. Post jobs, send proposals, and get paid securely." />
+    <meta name="keywords" content="freelance, marketplace, hire, jobs, proposals, contracts, escrow, payments" />
+    <meta property="og:title" content="SkillBridge — Freelance Marketplace" />
+    <meta property="og:description" content="Connect with top freelancers for development, design, AI, and more." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <title>SkillBridge — Freelance Marketplace</title>
+    <script>
+      window.addEventListener('error', function(e) {
+        const err = document.createElement('div');
+        err.style = "color: white; background: red; padding: 20px; font-family: monospace; position: absolute; z-index: 9999; top: 0; left: 0; width: 100%; white-space: pre-wrap;";
+        err.innerText = "ERROR: " + e.message + "\n" + e.filename + ":" + e.lineno + ":" + e.colno + "\n\n" + (e.error ? e.error.stack : '');
+        document.body.appendChild(err);
+      });
+      window.addEventListener('unhandledrejection', function(e) {
+        const err = document.createElement('div');
+        err.style = "color: white; background: red; padding: 20px; font-family: monospace; position: absolute; z-index: 9999; top: 0; left: 0; width: 100%; white-space: pre-wrap;";
+        err.innerText = "UNHANDLED PROMISE REJECTION: " + e.reason;
+        document.body.appendChild(err);
+      });
+    </script>
+  </head>
+  <body class="bg-surface-900 text-surface-100 font-sans antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
